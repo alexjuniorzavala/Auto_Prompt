@@ -107,7 +107,6 @@ def main():
     print(f"📄 {len(perguntas)} perguntas carregadas")
 
     options = uc.ChromeOptions()
-    # options.add_argument("--headless=new")  # Enable headless mode
     options.add_argument(f"--user-data-dir={USER_DATA_DIR}")
     options.add_argument(f"--profile-directory={PROFILE_DIR}")
     options.add_argument("--disable-blink-features=AutomationControlled")
@@ -128,27 +127,13 @@ def main():
 
     input("🔐 Confirma que estás logado e pressiona ENTER...")
 
-    # Enviar em lotes (batch) de N perguntas
-    BATCH_SIZE = 3
-    total = len(perguntas)
-    batch_count = (total + BATCH_SIZE - 1) // BATCH_SIZE
+    for i, pergunta in enumerate(perguntas, start=1):
+        print(f"\n➡️ Pergunta {i}/{len(perguntas)}")
+        print(pergunta)
 
-    for batch_index in range(batch_count):
-        start = batch_index * BATCH_SIZE
-        end = min(start + BATCH_SIZE, total)
-        batch = perguntas[start:end]
+        escrever_pergunta(wait, pergunta)
 
-        print(f"\n➡️ Enviando batch {batch_index + 1}/{batch_count} ({start + 1}-{end} de {total})")
-        for j, pergunta in enumerate(batch, start=1):
-            print(f"  {j}. {pergunta}")
-
-        # Monta prompt único com as perguntas separadas por quebras de linha
-        combined_prompt = "\n\n".join([f"Negócio: {p}" for idx, p in enumerate(batch)])
-
-        # Envia o prompt combinado
-        escrever_pergunta(wait, combined_prompt)
-
-        print("🧠 Aguardando resposta do batch...")
+        print("🧠 Aguardando resposta...")
         esperar_ciclo_completo_resposta(driver, wait)
 
         pausa = random.uniform(2, 4)

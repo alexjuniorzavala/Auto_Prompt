@@ -1,0 +1,371 @@
+Viveiro de mudas de plantas
+
+Produção de milho
+
+Moagem de milho (moinho comunitário)
+
+Produção de farinha de mandioca
+
+Produção de farinha de milho empacotada
+
+Produção de feijão empacotado
+
+Produção de amendoim torrado
+
+Produção de óleo de amendoim
+
+Produção de óleo de coco
+
+Produção de mel (apicultura)
+
+Envasamento e venda de mel
+
+Produção de carvão vegetal
+
+Produção de carvão ecológico
+
+Produção de briquetes
+
+Secagem e venda de peixe
+
+Secagem e venda de camarão
+
+Produção de ração animal
+
+Produção de ração para peixes
+
+Estufa agrícola
+
+Produção de mandioca
+
+Produção de batata-doce
+
+Produção de alface
+
+Produção de repolho
+
+Produção de pimentos
+
+Centro de recolha de produtos agrícolas
+
+Armazém de compra e revenda agrícola
+
+Produção de frutas locais
+
+Venda de frutas por atacado
+
+Produção de sumos naturais da própria horta
+
+Produção de capim para venda
+
+Criação de coelhos
+
+Produção de esterco orgânico
+
+Produção de compostagem
+
+Venda de sementes agrícolas
+
+Produção de plantas medicinais
+
+Produção de hortas comunitárias
+
+Mercearia de bairro
+
+Mini-supermercado
+
+Loja de conveniência
+
+Boutique de roupas
+
+Loja de roupas em segunda mão
+
+Loja de calçados
+
+Loja de cosméticos
+
+Loja de produtos capilares
+
+Loja de acessórios de celular
+
+Loja de capas e películas
+
+Loja de material escolar
+
+Papelaria
+
+Loja de utensílios domésticos
+
+Loja de plásticos e baldes
+
+Loja de móveis usados
+
+Loja de eletrodomésticos usados
+
+Loja de bebidas alcoólicas
+
+Loja de bebidas não alcoólicas
+
+Mini-armazém de bebidas
+
+Loja de gelo e bebidas frias
+
+Loja de carnes congeladas
+
+Talho / açougue
+
+Peixaria
+
+Loja de produtos congelados
+
+Loja de produtos naturais
+
+Loja de produtos tradicionais
+
+Loja de gás doméstico
+
+Loja de fogões e botijas
+
+Loja de material elétrico
+
+Loja de lâmpadas solares
+
+Loja de painéis solares
+
+Loja de baterias
+
+Loja de ventiladores
+
+Loja de material de construção
+
+Loja de ferragens
+
+Loja de tintas
+
+Loja agropecuária
+
+Loja de peças de bicicletas
+
+Loja de peças de motorizadas
+
+Loja de pneus usados
+
+Loja de colchões
+
+Loja de cortinas e tapetes
+
+Loja de artigos de cozinha
+
+Loja de produtos importados
+
+Loja grossista pequena
+
+Armazém de revenda
+
+Loja de telemóveis usados
+
+Loja de eletrónica simples
+
+Quiosque comercial fixo
+
+Contentor transformado em loja
+
+Padaria tradicional
+
+Padaria artesanal
+
+Pastelaria
+
+Fabrico de pão para revenda
+
+Venda de pão e café
+
+Cantina escolar
+
+Cantina empresarial
+
+Take-away simples
+
+Restaurante tradicional
+
+Restaurante self-service
+
+Venda diária de marmitas
+
+Venda de refeições por encomenda
+
+Produção de bolos para aniversários
+
+Produção de bolos simples para venda diária
+
+Produção de doces tradicionais
+
+Produção de rissóis e salgados
+
+Produção de salgados congelados
+
+Produção de pipocas
+
+Produção de amendoim embalado
+
+Produção de sumos naturais
+
+Produção de sumos engarrafados
+
+Produção de iogurte artesanal
+
+Produção de gelados artesanais
+
+Produção de sorvetes
+
+Fábrica artesanal de refrigerantes
+
+Produção de bebidas tradicionais
+
+Produção de café moído
+
+Torrefação de café
+
+Venda de café em grão
+
+Venda de frango assado
+
+Venda de espetadas
+
+Venda de hambúrguer artesanal
+
+Venda de pizzas caseiras
+
+Venda de milho cozido
+
+Venda de milho assado
+
+Produção de gelo em sacos
+
+Fábrica de gelo (escala média)
+
+Produção de água filtrada
+
+Venda de água em sacos
+
+Quiosque alimentar
+
+Produção de refeições congeladas
+
+Produção de massas frescas
+
+Produção de bolachas
+
+Produção de pão doce
+
+Produção de bolos industriais simples
+
+Venda de pequenos-almoços
+
+Venda de comida tradicional
+
+Venda de sopa diária
+
+Produção de molhos caseiros
+
+Catering para pequenos eventos
+
+Barbearia
+
+Salão de beleza
+
+Lavagem de carros
+
+Lavagem automóvel automática
+
+Centro de polimento automóvel
+
+Oficina de reparação de celulares
+
+Oficina de informática
+
+Oficina de bicicletas
+
+Oficina de motorizadas
+
+Oficina mecânica pequena
+
+Oficina elétrica automóvel
+
+Estação de troca de óleo
+
+Centro de alinhamento e pneus
+
+Lavandaria
+
+Lavandaria industrial pequena
+
+Empresa de limpeza
+
+Empresa de segurança local
+
+Centro de fotocópias e impressão
+
+Cyber café
+
+Centro de formação profissional
+
+Centro de explicações
+
+Creche / infantário
+
+Jardim infantil
+
+Escola privada básica
+
+Clínica de enfermagem básica
+
+Centro de exames médicos simples
+
+Farmácia comunitária
+
+Agência funerária
+
+Venda de caixões
+
+Serviços funerários completos
+
+Aluguer de quartos
+
+Casas para arrendar
+
+Parque de estacionamento pago
+
+Aluguer de motorizadas
+
+Parque de mototáxis
+
+Aluguer de bicicletas
+
+Aluguer de viaturas
+
+Aluguer de geradores
+
+Aluguer de máquinas de construção
+
+Aluguer de máquinas agrícolas
+
+Aluguer de ferramentas elétricas
+
+Aluguer de andaimes
+
+Aluguer de tendas para eventos
+
+Aluguer de cadeiras e mesas
+
+Aluguer de palcos e som
+
+Aluguer de painéis solares
+
+Aluguer de arcas congeladoras
+
+Armazém logístico pequeno
+
+Parque de contentores comerciais
+
+Parque industrial pequeno
